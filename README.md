@@ -8,6 +8,9 @@ Touch Hub takes over the Touch Bar in every app and gives each of your Grok Bot 
 
 - **Tap** a bot to jump straight to it in Grok Bot.
 - **Hold** a bot to start a voice chat with it. The bar turns into a live waveform of the bot's voice, with Mute and Hang up buttons.
+
+  ![Voice chat with Forge on the Touch Bar](docs/voice-mode.jpg)
+
 - **Living avatars.** Bots blink and look around using Grok Bot's own animation frames.
 - **Reply bounce.** When a bot answers, its avatar hops and your trackpad taps twice (you feel it with a finger on the trackpad).
 - **At a glance.** Pinned bots come first, then the most recently active. Blue means unread messages, with a count. Orange means the bot is waiting on you.
